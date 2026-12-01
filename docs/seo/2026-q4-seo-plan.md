@@ -502,3 +502,107 @@ Jobber holds 10 jobs since June: five finished in Columbia, one in New Franklin,
 - Text the review link to the two November Columbia customers and ask them to name the work.
 - Say what the New Franklin job was (house, building, slab) so the note can name it, and send any photos.
 - Drop phone photos from the 2026 jobs onto the T9 drive so the town pages and GBP can use them.
+
+---
+
+## Monthly update — 2026-12-01
+
+Scheduled run. Windows: 1 Nov – 28 Nov vs 4 Oct – 31 Oct. Overlaps the hand-run 23 Nov update by three weeks, so the direction matches; the numbers below are the calendar-month read.
+
+### Numbers (28 days vs prior 28)
+
+| Metric | Current | Prior | Change |
+|---|---|---|---|
+| Clicks | 34 | 30 | +13% |
+| Impressions | 2,682 | 2,260 | +19% |
+| Avg position | 10.9 | 11.6 | 0.7 better |
+| Home page via the GBP link (impressions / position) | 758 / 2.9 | 317 / 7.6 | 2.4x |
+| Asbestos-cluster impressions | 73 | 35 | +109% |
+| Concrete-cluster impressions | 135 | 81 | +67% |
+| Mobile home impressions | 116 | 172 | −33% |
+| St. Joseph queries (out of area, position 50+) | 100 | 50 | noise, ignore |
+
+Cluster rows count visible queries only (167 this window, 223 prior), so treat them as direction.
+
+**Tracked queries**
+
+| Query | Position | Impressions | Prior position | Change |
+|---|---|---|---|---|
+| demolition contractor Columbia MO | not seen | – | not seen | – |
+| demolition Columbia MO | not seen | – | not seen | – |
+| house demolition Columbia MO | not seen | – | not seen | – |
+| mobile home removal cost | 21.0 | 5 | 10.8 | 10.2 worse |
+| mobile home demolition cost | 14.4 | 25 | 12.5 | 1.9 worse |
+| concrete removal Columbia MO | not seen | – | not seen | – |
+| concrete removal cost per square foot | 43.5 | 4 | 23.0 (1 impression) | too thin to read |
+| parking lot removal Columbia MO | not seen | – | not seen | – |
+| parking lot replacement cost | not seen | – | not seen | – |
+| concrete driveway replacement Columbia MO | not seen | – | not seen | – |
+| demolition Jefferson City MO | not seen | – | not seen | – |
+| site preparation Columbia MO | not seen | – | not seen | – |
+
+Nine of the 12 still carry too little volume for Google to report. The map pack was not rechecked this run.
+
+**Top non-brand queries by impressions**
+
+| Query | Impressions | Position | Prior |
+|---|---|---|---|
+| concrete removal cost | 39 | 31.7 | 11 at 30.5 |
+| demolition company st joseph mo | 36 | 56.7 | out of area |
+| demolition estimate near me | 32 | 80.1 | 21 at 80.0 |
+| residential demolition st joseph mo | 28 | 51.6 | out of area |
+| mobile home demolition cost | 25 | 14.4 | 38 at 12.5 |
+| house demolition st joseph mo | 23 | 54.0 | out of area |
+| incomplete asbestos testing before demolition | 23 | 11.1 | new |
+| mobile home demolition and removal cost | 17 | 29.1 | 7 at 18.0 |
+| pre demolition inspection | 16 | 25.9 | 6 at 32.3 |
+| specialist demolition contractors | 12 | 62.8 | new |
+| asbestos removal columbia mo | 11 | 11.4 | 4 at 28.0 |
+| demolition services st joseph mo | 11 | 51.8 | out of area |
+| residential asbestos demolition inspection | 11 | 19.0 | 9 at 16.0 |
+| trailer removal cost | 10 | 8.5 | 15 at 8.4 |
+| concrete demolition cost | 9 | 30.7 | 2 at 44.5 |
+
+**Top pages by impressions**
+
+| Page | Impressions | Clicks | Position | Prior |
+|---|---|---|---|---|
+| Home page via the GBP link | 758 | 9 | 2.9 | 317 at 7.6 |
+| /blog/mobile-home-removal-cost-mid-missouri | 499 | 10 | 7.7 | 610, 0 clicks, 7.4 |
+| /blog/asbestos-inspection-before-demolition-missouri | 382 | 3 | 8.5 | 194 at 9.0 |
+| Home page, plain URL | 242 | 6 | 30.1 | 256 at 19.3 |
+| /blog/concrete-removal-cost-columbia-mo | 173 | 0 | 17.6 | 65 at 13.5 |
+| /blog/demolition-permit-columbia-mo | 111 | 0 | 7.7 | 130 at 7.7 |
+| /blog/house-demolition-cost-columbia-mo | 106 | 1 | 5.5 | 136 at 5.6 |
+| /demolition/ | 102 | 1 | 32.2 | 101 at 26.9 |
+| /locations/fulton-mo | 62 | 0 | 13.9 | 91 at 10.8 |
+| /locations/moberly-mo | 51 | 0 | 11.7 | 87 at 14.9 |
+
+**Moves over 30%**
+
+- Up: the GBP home link (2.4x impressions, position 7.6 to 2.9); asbestos cluster (+109%), with /demolition/asbestos-abatement/ going from 1 impression to 39 at position 10.3 and "asbestos removal columbia mo" from 28.0 to 11.4; concrete cluster (+67%); the mobile home cost post went from 0 clicks to 10 after the 20 Nov refresh.
+- Down: mobile home impressions (−33%), and "mobile home removal cost" slid from 10.8 to 21.0; "atlas demolition" fell from position 3.2 to 17.9 (second month down); the plain home page from 19.3 to 30.1; Fulton, Moberly and Ashland town pages lost 30–50% of impressions; /demolition/structural/ dropped from 57 impressions to 21 but its position improved to 7.0.
+- /demolition/ sits at 32.2. The new title went live 23 Nov, so only five days of this window carry it. Read it in January.
+- The old /services/demolition.html URL (57 impressions last window) has dropped out of the data. The 301s have finished doing their job.
+
+### Site check
+
+65 pages, no CRITICAL or HIGH issues, all host, redirect and 404 checks pass. Six MEDIUM items left as they are: meta descriptions a few characters over 160 on /demolition/ (180), /demolition/asbestos-abatement/ (175), /concrete/concrete-removal/ (167), /blog/ (162) and the barn post (162), and /estimate/ flagged thin at 131 words (it is a form page). No fixes made.
+
+### Blog
+
+Shipped 9 (all November rows are DONE), missed 0 outstanding, queue depth 6 (3 Dec through 21 Dec), rows added 0. Six of the nine November posts went out in one catch-up batch on 20 Nov after missed runs; the last three ran on schedule. The queue ends 21 Dec, so the January run will need to add rows.
+
+### Suggestions (ranked by expected impact)
+
+1. Rework the concrete removal cost post for the head term "concrete removal cost". It is the top non-brand query on the site (39 impressions) and sits at position 31.7 while the post itself slipped from 13.5 to 17.6; this was on the November list and has not been done.
+2. Link the asbestos inspection post to /demolition/asbestos-abatement/ high on the page, with "asbestos removal Columbia MO" in the anchor. The post draws 382 impressions and the money page just reached position 10.3, so one strong internal link is the cheapest push onto page one.
+3. Build the citations (Bing Places, Apple Business Connect, Yelp, BBB). The brand query "atlas demolition" has fallen to 17.9 and Google is mixing in other Atlas Demolition companies; listings that tie the name to Columbia and the phone number are what settles that.
+4. Keep the review push going toward 25. The GBP link is now 28% of all impressions at position 2.9, and reviews are what holds it there. Count was 18 on 23 Nov and was not rechecked this run.
+5. Add the cost table and the phrase "mobile home removal cost" to /demolition/mobile-home-removal/ and link to it from the cost post's first screen. The post is earning clicks now, but the tracked query dropped to 21.0 and the cluster lost a third of its impressions.
+
+### For Chris this month
+
+- Text the review link to the November customers and ask them to name the work and the town.
+- Create the Bing Places and Apple Business Connect listings (both are free, both import from the Google profile).
+- Drop phone photos from the 2026 jobs onto the T9 drive. Still open from November; the town pages and GBP posts are waiting on them.
