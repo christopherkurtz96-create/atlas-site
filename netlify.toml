@@ -3,9 +3,6 @@
 [build]
   publish = "."
 
-[functions]
-  directory = "netlify/functions"
-
 # Retire old privacy-policy URL — single canonical privacy page at /privacy
 # now that A2P 10DLC compliance language lives there.
 [[redirects]]

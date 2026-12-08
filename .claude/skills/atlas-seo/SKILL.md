@@ -17,7 +17,7 @@ Rewritten 24 Sep 2026 for the demolition-plus-concrete repositioning. The quarte
 - **Never write as a service:** land clearing, forestry mulching, brush hogging, tree or stump work, standalone excavation or trenching, septic, foundation repair, concrete leveling, mudjacking, patch repair, general repairs.
 - **Claims allowed:** licensed and insured (GL, umbrella, workers' comp). Nothing else.
 - **Framing:** locally owned, same people on the bid and on the site. Not "Chris does everything."
-- **Terminology:** the consultation is the process (free on-site consultation), the bid is the deliverable (fixed price in writing). Never "estimate" or "quote" in UI copy. "Estimate" is allowed only as a search keyword in blog titles and metas. No turnaround-time promises.
+- **Terminology:** the consultation is the process (free on-site consultation), the bid is the deliverable (fixed price in writing). The site-wide button is "Free estimate" (owner's call, Dec 2026) and goes to the short request form at /estimate/. Outside that button and links to the form, keep to "site visit" and "fixed price in writing"; never "quote" in UI copy. No turnaround-time promises.
 - **GBP:** primary category Demolition Contractor; also Concrete Contractor, Excavating Contractor, Debris Removal Service. Managed under christopher.kurtz.96@gmail.com. Book Online button is Jobber's request form (kept on purpose).
 
 ## URL tree

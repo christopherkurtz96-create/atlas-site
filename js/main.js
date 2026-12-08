@@ -240,7 +240,7 @@ if ('serviceWorker' in navigator) {
     });
 }
 
-// Conversion events: phone clicks (GA4). Get-my-price submits are reported from /estimate/app.js.
+// Conversion events: phone clicks (GA4). Free estimate form submits are reported from the /estimate/ page itself.
 document.addEventListener('DOMContentLoaded', function() {
     if (typeof gtag !== 'function') return;
     document.querySelectorAll('a[href^="tel:"]').forEach(function(a) {
