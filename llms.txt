@@ -9,6 +9,7 @@ What we do not do: land clearing, forestry mulching, tree work, standalone excav
 ## Services
 - [Demolition services](https://deployatlas.com/demolition/): hub for all demolition work, pricing model, permits and disconnects, FAQ
 - [House, garage and barn demolition](https://deployatlas.com/demolition/structural/): structural teardowns with basement backfill and final grade
+- [Commercial demolition](https://deployatlas.com/demolition/commercial/): light commercial building teardowns for owners, developers and general contractors; per-square-foot ranges, permits and notices
 - [Mobile home removal](https://deployatlas.com/demolition/mobile-home-removal/): single and double-wide removal, cost ranges, permits, paperwork
 - [Interior and selective demolition](https://deployatlas.com/demolition/interior-selective/): commercial strip-outs, tenant finish demo, occupied buildings
 - [Asbestos abatement before demolition](https://deployatlas.com/demolition/asbestos-abatement/): inspection, abatement by a Missouri-registered contractor and DNR notices arranged under the demolition contract
