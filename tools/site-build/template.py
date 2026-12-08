@@ -298,7 +298,7 @@ def default_sidebar(path):
                         </ul>
                     </div>
                     <div class="sidebar-card sidebar-cta">
-                        <h4>Free On-Site Consultation</h4>
+                        <h4>Free On-Site Estimate</h4>
                         <p>We walk the site with you, then put a fixed price in writing.</p>
                         <a href="/estimate/" class="btn btn-primary">Free estimate</a>
                         <a href="{PHONE_TEL}" class="btn btn-outline-orange" style="margin-top:10px">{PHONE}</a>

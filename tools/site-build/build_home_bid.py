@@ -51,7 +51,7 @@ hero = '''    <section class="hero">
                     Tear it out. Haul it off. Put it back.
                 </div>
                 <h1>Professional <span>Demolition</span> &amp; <span>Site Work</span> Services</h1>
-                <p class="hero-subtitle">Houses, mobile homes, garages, barns and commercial buildings down. Driveways and parking lots out and poured new. Free consultation, fixed price in writing. Columbia, MO.</p>
+                <p class="hero-subtitle">Houses, mobile homes, garages, barns and commercial buildings down. Driveways and parking lots out and poured new. Free estimate, fixed price in writing. Columbia, MO.</p>
                 <div class="hero-btns">
                     <a href="/estimate/" class="btn btn-primary btn-lg">Free estimate</a>
                     <a href="tel:5732346641" class="btn btn-outline btn-lg">Call (573) 234-6641</a>
@@ -122,7 +122,7 @@ services = f'''    <section class="section bg-white" id="services">
     </section>
 '''
 
-STEPS=[("Free Consultation","We walk the site with you and tell you what we'd do."),("Written Bid","A fixed price for labor and equipment in writing, with disposal billed at actual tonnage."),("Prep","Permitting, utility disconnects and the schedule are on us. You don't chase anybody."),("Tear Out and Put Back","The work, the haul, and the finish you chose, on one invoice.")]
+STEPS=[("Free Estimate","Send the form or call. We walk the site with you and tell you what we'd do."),("Written Bid","A fixed price for labor and equipment in writing, with disposal billed at actual tonnage."),("Prep","Permitting, utility disconnects and the schedule are on us. You don't chase anybody."),("Tear Out and Put Back","The work, the haul, and the finish you chose, on one invoice.")]
 process = '''    <section class="section process-section">
         <div class="container">
             <div class="section-header">
