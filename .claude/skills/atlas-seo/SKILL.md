@@ -17,7 +17,7 @@ Rewritten 24 Sep 2026 for the demolition-plus-concrete repositioning. The quarte
 - **Never write as a service:** land clearing, forestry mulching, brush hogging, tree or stump work, standalone excavation or trenching, septic, foundation repair, concrete leveling, mudjacking, patch repair, general repairs.
 - **Claims allowed:** licensed and insured (GL, umbrella, workers' comp). Nothing else.
 - **Framing:** locally owned, same people on the bid and on the site. Not "Chris does everything."
-- **Terminology:** the consultation is the process (free on-site consultation), the bid is the deliverable (fixed price in writing). The site-wide button is "Free estimate" (owner's call, Dec 2026) and goes to the short request form at /estimate/. Outside that button and links to the form, keep to "site visit" and "fixed price in writing"; never "quote" in UI copy. No turnaround-time promises.
+- **Terminology:** the free estimate is the process (send the form or call, then a free site visit), the bid is the deliverable (fixed price in writing). The site-wide button is "Free estimate" (owner's call, Dec 2026) and goes to the short request form at /estimate/. Outside that button and links to the form, keep to "site visit" and "fixed price in writing"; never "quote" in UI copy. No turnaround-time promises.
 - **GBP:** primary category Demolition Contractor; also Concrete Contractor, Excavating Contractor, Debris Removal Service. Managed under christopher.kurtz.96@gmail.com. Book Online button is Jobber's request form (kept on purpose).
 
 ## URL tree
@@ -48,7 +48,7 @@ Rewritten 24 Sep 2026 for the demolition-plus-concrete repositioning. The quarte
 - **Concrete and parking lots** (hub `/concrete/`): removal cost, replacement cost, asphalt vs concrete, phasing, base failure, recycling, church/school/commercial lots, driveway base.
 - **Site restoration** (`/site-work/`): backfill, grading, pad prep, what's left after a teardown. Framed as the finish, never as a standalone service.
 
-Cadence: two posts a week (Mon demolition, Thu concrete) from the Notion "Quarterly Atlas Blog Post" page, via the `atlas-weekly-blog` task. 1,500–2,000 words. Primary link to the money page in the row's Notes, one sibling link, FAQ with FAQPage schema, byline "By Chris Kurtz, Owner — ATLAS Demolition & Site Work," CTA "Request a Free Consultation" → `/estimate/`. After a post publishes run `python3 tools/site-build/site_pass.py --no-delete`.
+Cadence: two posts a week (Mon demolition, Thu concrete) from the Notion "Quarterly Atlas Blog Post" page, via the `atlas-weekly-blog` task. 1,500–2,000 words. Primary link to the money page in the row's Notes, one sibling link, FAQ with FAQPage schema, byline "By Chris Kurtz, Owner — ATLAS Demolition & Site Work," CTA "Request a Free Estimate" → `/estimate/`. After a post publishes run `python3 tools/site-build/site_pass.py --no-delete`.
 
 ## National pillar posts (the LaBonne's play)
 
