@@ -150,7 +150,7 @@ print("redirect rules:",toml.count("[[redirects]]"))
 
 # ---- sitemap ----
 today=datetime.date.today().isoformat()
-prio={"/":"1.0","/demolition/":"0.9","/concrete/":"0.9","/concrete/concrete-removal/":"0.9","/concrete/parking-lot-removal/":"0.9","/demolition/structural/":"0.8","/demolition/mobile-home-removal/":"0.8","/demolition/interior-selective/":"0.8","/concrete/driveway-replacement/":"0.8","/site-work/":"0.7","/services":"0.6","/service-areas":"0.6","/about":"0.5","/contact":"0.6"}
+prio={"/":"1.0","/demolition/":"0.9","/concrete/":"0.9","/concrete/concrete-removal/":"0.9","/concrete/parking-lot-removal/":"0.9","/demolition/structural/":"0.8","/demolition/mobile-home-removal/":"0.8","/demolition/commercial/":"0.8","/demolition/interior-selective/":"0.8","/concrete/driveway-replacement/":"0.8","/site-work/":"0.7","/services":"0.6","/service-areas":"0.6","/about":"0.5","/contact":"0.6"}
 urls=[]
 for f in all_pages():
     if f in ("404.html","thank-you.html","sitemap.html"): continue

@@ -107,8 +107,9 @@ services = f'''    <section class="section bg-white" id="services">
             </div>
 
             <h3 class="section-sub" style="margin-top:50px">Demolition</h3>
-            <div class="sub-services-grid" style="margin-top: 18px;">
+            <div class="sub-services-grid sub-services-grid-4" style="margin-top: 18px;">
 {sub_card("/images/house-demolition.jpg","House demolition in progress in Columbia, MO","House, Garage &amp; Barn Teardowns","Structural demolition with the basement filled and the lot graded when we leave.","/demolition/structural/")}
+{sub_card("/images/concrete-wall-removal-excavator.jpg","Cat 308 excavator breaking out a concrete wall on a job site in Columbia, MO","Commercial Demolition","Light commercial buildings down for owners, developers and GCs, slab out and pad graded.","/demolition/commercial/")}
 {sub_card("/images/mobile-home.jpg","Mobile home demolition with excavator and dumpster","Mobile Home Removal","Single and double-wides demolished in place, steel scrapped, pad left clean.","/demolition/mobile-home-removal/")}
 {sub_card("/images/interior-demolition.jpg","Commercial interior strip-out down to the shell","Interior &amp; Selective Demo","Strip-outs, tenant finish demo, porches and additions, occupied buildings.","/demolition/interior-selective/")}
             </div>
@@ -205,6 +206,7 @@ home_html = T.page(
     keywords="demolition contractor Columbia MO, demolition company Columbia Missouri, concrete removal Columbia MO, parking lot removal, mobile home removal, house demolition, concrete contractor Columbia MO, site work",
     h1="", subtitle="", crumbs=[["/","Home"]], body=home_body, faqs=home_faqs,
     og_image="/images/house-demolition-teardown-excavator.jpg",
+    extra_head="    <style>@media (min-width: 1025px) { .sub-services-grid-4 { grid-template-columns: repeat(4, 1fr); } }</style>\n",
 )
 # the custom layout still emits BreadcrumbList for a single crumb; drop it on the home page
 home_html = re.sub(r'    <script type="application/ld\+json">\n\{\n    "@context": "https://schema.org",\n    "@type": "BreadcrumbList".*?</script>\n', '', home_html, count=1, flags=re.S)
