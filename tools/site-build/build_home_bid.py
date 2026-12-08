@@ -53,7 +53,7 @@ hero = '''    <section class="hero">
                 <h1>Professional <span>Demolition</span> &amp; <span>Site Work</span> Services</h1>
                 <p class="hero-subtitle">Houses, mobile homes, garages, barns and commercial buildings down. Driveways and parking lots out and poured new. Free consultation, fixed price in writing. Columbia, MO.</p>
                 <div class="hero-btns">
-                    <a href="/estimate/" class="btn btn-primary btn-lg">Get my price</a>
+                    <a href="/estimate/" class="btn btn-primary btn-lg">Free estimate</a>
                     <a href="tel:5732346641" class="btn btn-outline btn-lg">Call (573) 234-6641</a>
                 </div>
                 <div class="hero-stats">
@@ -164,7 +164,7 @@ cta = f'''    <section class="cta-section">
         <div class="container">
             <h2>Get a Number on It</h2>
             <p>Tell us what's coming out and what you want left behind. We walk the site and send a fixed price in writing.</p>
-            <a href="/estimate/" class="btn btn-outline btn-lg">Get my price</a>
+            <a href="/estimate/" class="btn btn-outline btn-lg">Free estimate</a>
             <div class="cta-phone">
                 {T.PHONE_SVG}
                 <a href="{T.PHONE_TEL}">{T.PHONE}</a>
@@ -212,5 +212,5 @@ open(f"{REPO}/index.html","w").write(home_html)
 print("index.html", len(home_html), "divs", home_html.count("<div"), home_html.count("</div>"))
 
 
-# The /consultation/ page was retired in Nov 2026. Every lead CTA now points at /estimate/ (Get my price),
+# The /consultation/ page was retired in Nov 2026. Every lead CTA now points at /estimate/ (Free estimate),
 # and /consultation/ 301s there (see netlify.toml), so this script only builds the home page.
