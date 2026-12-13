@@ -1751,3 +1751,22 @@ body.nav-open .site-action-bar { display: none !important; }
     .site-action-bar { display: grid; }
     body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 }
+
+/* ---- Blog posts: in-text links ----
+   Body links in a post are underlined in orange so readers can see them.
+   Direct-child selectors on purpose: the table of contents, quick-answer,
+   highlight and info boxes, the CTA block and .btn buttons sit in their own
+   wrappers and keep their own styling. */
+.blog-content > p a,
+.blog-content > ul a,
+.blog-content > ol a {
+    text-decoration: underline;
+    text-decoration-color: var(--construction-orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+.blog-content > p a:hover,
+.blog-content > ul a:hover,
+.blog-content > ol a:hover {
+    color: var(--construction-orange);
+}
