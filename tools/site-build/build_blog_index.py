@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import template as T
 
 GROUPS = [
-    ("Concrete and paving", "concrete", re.compile(r"concrete|parking-lot|driveway|patio|asphalt")),
+    ("Concrete and paving", "concrete", re.compile(r"concrete|parking-lot|driveway|patio|asphalt|retaining-wall")),
     ("Permits, process and planning", "planning", re.compile(r"asbestos|permit|utility|insurance|debris|how-long|what-to-expect|hire-|demolish-or-renovate|grading")),
     ("Demolition costs and job types", "demolition", re.compile(r".")),
 ]
