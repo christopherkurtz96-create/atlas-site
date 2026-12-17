@@ -10,7 +10,7 @@ import template as T
 
 GROUPS = [
     ("Concrete and paving", "concrete", re.compile(r"concrete|parking-lot|driveway|patio|asphalt|retaining-wall")),
-    ("Permits, process and planning", "planning", re.compile(r"asbestos|permit|utility|insurance|debris|how-long|what-to-expect|hire-|demolish-or-renovate|grading")),
+    ("Permits, process and planning", "planning", re.compile(r"asbestos|permit|utility|insurance|debris|how-long|what-to-expect|hire-|demolish-or-renovate|grading|site-restoration")),
     ("Demolition costs and job types", "demolition", re.compile(r".")),
 ]
 ORDER = ["demolition", "planning", "concrete"]
