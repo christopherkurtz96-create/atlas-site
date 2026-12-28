@@ -266,7 +266,7 @@ Work down the list as time allows. Nothing here has a deadline except the weekly
 - [ ] Request indexing for /concrete/parking-lot-removal/ in Search Console (URL inspection, "Request indexing").
 - [x] CTA wording decided 28 Dec: "Free estimate" everywhere. Notion table and all three routine prompts updated.
 - [x] Blog task fix approved 28 Dec: it now runs every weekday at 1 PM and publishes up to two overdue posts per run.
-- [ ] Keep the Mac awake for the blog task: add Claude to Login Items and run `sudo pmset repeat wakeorpoweron MTWRF 12:50:00` once in Terminal.
+- [ ] Add Claude to Login Items (System Settings, General, Login Items) so it reopens after a restart or power loss. The Mac is already set to never sleep and to restart after power loss, so no wake schedule is needed.
 - [ ] Drop photos onto the T9 drive for the jobs missing from Drive: Columbia deck removal and bathroom gut (June), the Vandiver Place and Clark mobile homes (October), the two Columbia interior jobs (November), the Rocheport greenhouse, deck and fence removal (November), and anything shot after 27 Aug.
 - [ ] Say whether any finished work exists in Jefferson City, Fulton, Moberly, Fayette, Boonville or Ashland that is not in Jobber. Until then those pages make no job claims.
 - [ ] Approve the Instagram name, the two website links and the Facebook About line being changed (Instagram: "ATLAS Demolition & Site Work"; both links: https://deployatlas.com; Facebook About: drop land clearing, add concrete).
