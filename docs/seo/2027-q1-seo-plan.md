@@ -221,7 +221,7 @@ Unchanged.
 | Chris | Mon + Thu afternoons | Read the SMS from the blog task; skim the post on the phone. |
 | Chris | Any job completion | Review ask + text. Two photos to GBP. |
 | Chris | Friday, 20 min | One GBP post. Reply to any reviews. |
-| Claude | Mon + Thu | Post publishes via the task. Run site_pass. |
+| Claude | Mon + Thu (weekday catch-up) | Post publishes via the task. Run site_pass. |
 | Claude | 1st of month | Crawl, GSC pull, AI check, report to Chris. |
 
 ---
@@ -264,8 +264,9 @@ Work down the list as time allows. Nothing here has a deadline except the weekly
 
 - [ ] Give Claude one number for the scorecard: roughly how many photos went onto the Google profile since October. (Review count came in on 28 Dec: 19.)
 - [ ] Request indexing for /concrete/parking-lot-removal/ in Search Console (URL inspection, "Request indexing").
-- [ ] Decide the CTA wording for good: "Free estimate" (what the site says since 8 Dec) or "Free consultation" (what the routines and the Notion table still say). Tell Claude and he'll make them match.
-- [ ] Approve the blog task fix. It ran on time 8 of 25 times last quarter. The fix is a weekday schedule with catch-up, plus keeping the Mac awake at 1 PM.
+- [x] CTA wording decided 28 Dec: "Free estimate" everywhere. Notion table and all three routine prompts updated.
+- [x] Blog task fix approved 28 Dec: it now runs every weekday at 1 PM and publishes up to two overdue posts per run.
+- [ ] Keep the Mac awake for the blog task: add Claude to Login Items and run `sudo pmset repeat wakeorpoweron MTWRF 12:50:00` once in Terminal.
 - [ ] Drop photos onto the T9 drive for the jobs missing from Drive: Columbia deck removal and bathroom gut (June), the Vandiver Place and Clark mobile homes (October), the two Columbia interior jobs (November), the Rocheport greenhouse, deck and fence removal (November), and anything shot after 27 Aug.
 - [ ] Say whether any finished work exists in Jefferson City, Fulton, Moberly, Fayette, Boonville or Ashland that is not in Jobber. Until then those pages make no job claims.
 - [ ] Approve the Instagram name, the two website links and the Facebook About line being changed (Instagram: "ATLAS Demolition & Site Work"; both links: https://deployatlas.com; Facebook About: drop land clearing, add concrete).
@@ -325,7 +326,7 @@ Work down the list as time allows. Nothing here has a deadline except the weekly
 
 | Routine | When | What it does | Source of truth |
 |---|---|---|---|
-| `atlas-weekly-blog` | Mon + Thu, 1:00 PM | Takes the next row from the Notion schedule, writes and publishes the post, marks the row DONE, texts the link. | Notion "Quarterly Atlas Blog Post" table |
+| `atlas-weekly-blog` | Every weekday, 1:00 PM | Posts are dated Mon and Thu. Each run publishes up to two overdue rows from the Notion schedule, marks them DONE and texts the link. Tue, Wed and Fri runs exit silently when nothing is overdue. | Notion "Quarterly Atlas Blog Post" table |
 | `atlas-monthly-seo-review` | 1st of the month, 1:00 PM | Crawl, 28 days of Search Console against the prior 28, blog queue check, appends a "Monthly update" to this file, texts a summary. | This file, section 6 |
 | `atlas-quarterly-seo-plan` | 22nd of Mar, Jun, Sep, Dec, 1:00 PM | Full audit, scorecard against section 2, next quarter's plan file, 24 new Notion rows, texts the top three asks. | This file as template |
 
@@ -333,4 +334,4 @@ Work down the list as time allows. Nothing here has a deadline except the weekly
 
 **Outside this repo.** Two routines run elsewhere as of 28 Dec: a Monday 8 AM social and GBP draft routine, and a first-Monday local and AI search check that repeats the 28 Dec hand checks. Their results should be copied into the monthly update here.
 
-**Known gaps in the routines.** The blog task misses about half its runs. The 1 Nov monthly review left no update. This quarterly run fired six days late. The PageSpeed API has never returned a number (the 28 Dec figures were taken by hand). The routine prompts still say "free consultation" and name /consultation/, which the site retired on 8 Dec.
+**Known gaps in the routines.** The blog task misses about half its runs. The 1 Nov monthly review left no update. This quarterly run fired six days late. The PageSpeed API has never returned a number (the 28 Dec figures were taken by hand). The routine prompts were switched to "Free estimate" and /estimate/ on 28 Dec.
