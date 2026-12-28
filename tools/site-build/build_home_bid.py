@@ -13,6 +13,9 @@ ARROW = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="curre
 PIN = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>'
 CHECK = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>'
 
+# Descriptive link text per card (Lighthouse flags repeated "Learn More" links).
+LINK_TEXT = {"/demolition/structural/":"Structural demolition","/demolition/commercial/":"Commercial demolition","/demolition/mobile-home-removal/":"Mobile home removal","/demolition/interior-selective/":"Interior demolition","/concrete/concrete-removal/":"Concrete removal","/concrete/parking-lot-removal/":"Parking lot removal and replacement","/site-work/":"Site work"}
+
 def sub_card(img, alt, h4, p, href):
     return f'''                <div class="sub-service-card">
                     <div class="sub-service-card-image">
@@ -22,7 +25,7 @@ def sub_card(img, alt, h4, p, href):
                         <h4>{h4}</h4>
                         <p>{p}</p>
                         <a href="{href}" class="learn-more">
-                            Learn More
+                            {LINK_TEXT.get(href, "Learn more about " + h4)}
                             {ARROW}
                         </a>
                     </div>

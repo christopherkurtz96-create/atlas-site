@@ -19,8 +19,33 @@ Live crawl of all 70 sitemap URLs, Search Console for 27 Sep – 25 Dec against 
 | Sitemap | 70 URLs submitted, 0 errors, 0 warnings. Google last fetched it 27 Dec. |
 | Indexing | Home, /demolition/, /concrete/parking-lot-removal/, /concrete/concrete-removal/ and /estimate/ are all "Submitted and indexed" with the apex as Google's canonical. /consultation/ reads "Page with redirect" pointing at /estimate/, which is correct. |
 | Crawl freshness | Home crawled 26 Dec, concrete removal 26 Dec, /demolition/ 20 Dec, /estimate/ 21 Dec. **/concrete/parking-lot-removal/ was last crawled 24 Sep.** Google has not been back in three months. |
-| PageSpeed | Not measured. The PageSpeed API returned "quota exceeded" for the third quarter-end in a row. See section 9. |
+| PageSpeed | Measured by hand on 28 Dec (table below). The API returned "quota exceeded" for the third quarter-end in a row. |
 | GA4, 90 days | 936 sessions. Organic search 268, direct 516, paid search 103, organic social 22, AI assistants 13, referral 5. |
+
+**PageSpeed Insights, 28 Dec (lab data; no real-user data yet)**
+
+| Page | Device | Performance | Accessibility | SEO | LCP | TBT | CLS |
+|---|---|---|---|---|---|---|---|
+| Home | Mobile | 97 | 93 | 92 | 1.5 s | 170 ms | 0.004 |
+| Home | Desktop | 100 | 93 | 92 | 0.4 s | 20 ms | 0.033 |
+| /concrete/parking-lot-removal/ | Mobile | 100 | 92 | 100 | 1.5 s | 50 ms | 0.002 |
+| /concrete/parking-lot-removal/ | Desktop | 98 | 92 | 100 | 0.9 s | 90 ms | 0.035 |
+
+Flags: about 7 MB of oversized images on the home page, seven "Learn More" links with no descriptive text, render-blocking font and stylesheet requests, minor contrast and heading-order items. The first two were fixed the same day (section 8).
+
+**Local search, hand check 28 Dec (signed out, location Columbia)**
+
+| Query | Map pack | Organic |
+|---|---|---|
+| demolition contractor columbia mo | 1st | 1st (home page) |
+| concrete removal columbia mo | 2nd, behind Lage's Concrete | 2nd (/concrete/concrete-removal/), behind Watson Concrete |
+| parking lot removal columbia mo | 1st | 1st (/concrete/parking-lot-removal/) |
+
+Google reviews: 19 at 5.0.
+
+**AI search, hand check 28 Dec (signed out)**
+
+ATLAS was named in 4 of 4 ChatGPT answers and 4 of 4 Gemini answers for the three head queries and "how much to remove a mobile home in Missouri." ChatGPT listed ATLAS first for the demolition query, third of five for concrete removal, and after four others for parking lots. Gemini listed ATLAS first for demolition and parking lots. Both quote the mobile home price ranges from the service page. Perplexity would not answer signed out.
 
 **Search Console, 90 days against the prior 90**
 
@@ -45,7 +70,7 @@ Cluster rows count only the queries Google reports (502 this quarter, 358 prior)
 
 **Findings that drive this plan**
 
-1. The parking lot page drew 6 impressions all quarter and has not been recrawled since launch. It is the page the concrete lane exists to sell.
+1. The parking lot page ranks first in the map pack and in organic for "parking lot removal columbia mo," but drew only 6 reported impressions all quarter and has not been recrawled since launch. The local query is won; the volume is in the cost and replacement terms, where the site has no page-1 position yet.
 2. Concrete has demand but weak positions. "Concrete removal cost" has 74 impressions at position 35. "Driveway replacement" has 52 at 7.9 and is the first concrete term on page 1.
 3. "Demolition estimate near me" is the largest non-brand query (148 impressions) and sits at position 65.
 4. The town pages rank for the wrong work. Fayette, Moberly and Ashland pull "concrete repair" searches (85 impressions at 13–16), and Fulton, Boonville and Ashland pull "general contractor" searches. ATLAS sells neither.
@@ -63,16 +88,16 @@ Cluster rows count only the queries Google reports (502 this quarter, 358 prior)
 |---|---|---|---|---|
 | Organic clicks per 90 days | ~100 | 300 | 101 | **Missed.** Flat. The new pages are getting seen but rank too low to be clicked. |
 | Non-brand impressions per 90 days | ~4,000 | 12,000 | 2,903 | **Missed.** The baseline held 2,312 land clearing impressions that were retired. Without those and the St. Joseph noise it went 1,577 → 2,161 (+37%). |
-| "demolition contractor Columbia MO" web result | not on page 1 | page 1 | Home page first in organic, ATLAS first in the map pack (hand check, 23 Nov) | **Hit**, on the hand check. Search Console does not report this query, so it was not re-verified in this run. |
+| "demolition contractor Columbia MO" web result | not on page 1 | page 1 | Home page first in organic, ATLAS first in the map pack (hand checks 23 Nov and 28 Dec) | **Hit.** |
 | Mobile home removal cost post | position 12 | ≤5 | 7.8 on 1,967 impressions, 12 clicks | **Missed.** Up four places; clicks came after the 20 Nov refresh. |
 | Concrete queries, total impressions | 13 | 1,500 | 448 | **Missed.** 34x the baseline, 30% of the target. |
-| Parking lot and driveway queries | 0 | first page-1 rankings | "driveway replacement" at 7.9 (52 impressions); no parking lot query with real volume on page 1 | **Partial.** Driveway yes, parking lot no. |
-| Google reviews | 11 (5.0) | 25, 5 naming concrete | 18 on 23 Nov | **Chris to fill.** |
+| Parking lot and driveway queries | 0 | first page-1 rankings | "driveway replacement" at 7.9 (52 impressions); "parking lot removal columbia mo" first in organic and the map pack (hand check 28 Dec) | **Hit.** The parking lot term has almost no reported volume yet. |
+| Google reviews | 11 (5.0) | 25, 5 naming concrete | 19 (5.0) on 28 Dec | **Missed.** Eight new in the quarter against a target of 14. |
 | GBP photos added per month | ad hoc | 10+ | not readable from here | **Chris to fill.** |
 | Lead form submissions | no baseline | tracked from day one | Tracked. GA4 shows 10 `consultation_submit` and 5 `generate_lead` events | **Hit.** Counts may include test submissions. |
 | Phone clicks from site | not tracked | tracked from day one | Tracked. 6 `phone_click` events | **Hit.** |
 
-Three hit, one partial, four missed, two waiting on Chris's numbers.
+Four hit, five missed, one waiting on Chris's number (GBP photos).
 
 ### Q1 2027 baseline and targets
 
@@ -82,14 +107,16 @@ Baseline window: 27 Sep – 25 Dec 2026. Hit targets are raised by half. Missed 
 |---|---|---|
 | Organic clicks per 90 days | 101 | 300 |
 | Non-brand impressions per 90 days (reported queries) | 2,903 | 12,000 |
-| "demolition contractor Columbia MO" | home page first (23 Nov hand check) | home page holds the top 3, checked by hand monthly |
+| "demolition contractor Columbia MO" | first in map pack and organic (28 Dec) | holds first in both, checked by hand monthly |
+| "concrete removal Columbia MO" | second in map pack and organic (28 Dec) | first in one of the two |
 | /demolition/ hub, average position | 38.3 | 20 or better |
 | Mobile home removal cost post | position 7.8 | ≤5 |
 | Concrete queries, total impressions | 448 | 1,500 |
 | "driveway replacement" | position 7.9 | top 5 |
-| Parking lot queries | none on page 1 with volume | one query with 10+ impressions on page 1 |
+| Parking lot queries | local term first by hand check; none reported with volume | one query with 10+ reported impressions on page 1 |
 | /concrete/parking-lot-removal/ impressions | 6 | 150 |
-| Google reviews | 18 on 23 Nov | 25, at least 5 naming concrete or a parking lot |
+| Google reviews | 19 on 28 Dec | 25, at least 5 naming concrete or a parking lot |
+| AI answers naming ATLAS (ChatGPT + Gemini, 4 queries each) | 8 of 8 | 8 of 8, and listed in the top 3 for concrete removal and parking lots |
 | GBP photos added per month | Chris to fill | 10+ |
 | Lead form submissions per 90 days (GA4) | 15 | 23 |
 | Phone clicks per 90 days (GA4) | 6 | 9 |
@@ -102,16 +129,17 @@ Baseline window: 27 Sep – 25 Dec 2026. Hit targets are raised by half. Missed 
 
 The profile link sent 29 of the quarter's 101 clicks, at position 4.8. It is the best-performing asset ATLAS has. Reviews and photos are what hold it.
 
-- Reviews: 18 → 25. Ask at every completion, text the link the same day, ask them to name the work and the town.
-- Photos: 2–3 a week from real jobs, captioned with town and service. The photo library still ends in January 2026, which blocks the money pages, the town pages and GBP posts alike.
+- Reviews: 19 → 25. Ask at every completion, text the link the same day, ask them to name the work and the town.
+- Photos: 2–3 a week from real jobs, captioned with town and service. Correction to the November note: the Drive folder `ATLAS/Media - iCloud Import` holds 635 files from ten 2026 jobs through 27 Aug, including 186 from the New Franklin house demolition. Jobs after August are not in it, and there is still no finished pour or finished parking lot photo.
 - One GBP post a week, alternating demolition and concrete. CTA matches the site: "Request a free estimate."
 - Land clearing impressions on the profile fell from 2,312 to 30. The October services cleanup worked. No further action.
 - Monthly hand check from Columbia: "demolition contractor columbia mo," "concrete removal columbia mo," "parking lot removal columbia mo." Record map pack and organic position.
 
 ### Lane B — Organic (site and content)
 
-**Parking lot page first.** Six impressions in 90 days and no crawl since 24 Sep.
-- January week 1: request indexing in Search Console. Add a link to it from the home page concrete card, /concrete/, /demolition/commercial/ and the four parking lot posts, using "parking lot removal and replacement" in the anchor.
+**Parking lot page.** First for the local query, six reported impressions, no crawl since 24 Sep.
+- January week 1: request indexing in Search Console (Chris or Kelly, from the Search Console screen; there is no API for it).
+- Internal links are already in place: the nav, the home card, /concrete/, /demolition/commercial/ and all five parking lot posts link to it. No link work needed.
 - Add a "recent work" block the day a finished lot photo exists.
 - Four of the quarter's Thursday posts link to it (replacement cost, base, property managers, drainage).
 
@@ -123,13 +151,13 @@ The profile link sent 29 of the quarter's 101 clicks, at position 4.8. It is the
 - /blog/concrete-removal-cost-columbia-mo: reworked 8 Dec for the head term. Give it until the February update, then the 11 Mar refresh row adds the sidewalk, patio, slab and driveway removal variants.
 
 **Content for clusters with demand and weak positions**
-- "Demolition estimate near me" (148 impressions, position 65): 1 Feb post on what a written bid should include. Also add 150 words to /estimate/ that say what the free estimate covers, where ATLAS works and how the number is built.
+- "Demolition estimate near me" (148 impressions, position 65): 1 Feb post on what a written bid should include. /estimate/ got 200 words on what the estimate covers, what ATLAS bids and where it works (done 28 Dec).
 - Concrete removal variants (sidewalk, driveway, slab, patio: about 60 impressions at 20–36): 21 Jan and 28 Jan posts, then the March refresh.
 - Driveway replacement (52 at 7.9): 7 Jan process post linking to /concrete/driveway-replacement/. Add "driveway replacement" to that page's H1 or first sentence if it isn't there.
 - Asbestos (173 impressions, money page at 13.2): the unpublished 21 Dec abatement cost row runs this week. 25 Jan pre-demolition inspection checklist ("pre demolition inspection," 33 impressions at 21.9).
 - Mobile home variants (ten queries at 9–13): add the single-wide and double-wide price table to /demolition/mobile-home-removal/ and link it from the cost post's first screen. Carried from the December update.
 
-**Town pages.** Rewrite the concrete paragraph on the Fayette, Moberly and Ashland pages to say removal and replacement in plain words and that ATLAS does not do patch repair or leveling. Remove any "general contractor" phrasing from Fulton, Boonville and Ashland. Job notes and photos go on as real jobs finish. Town posts this quarter: Jefferson City (11 Jan), Moberly (11 Feb), Fayette (8 Mar).
+**Town pages.** All seven already say ATLAS does not do leveling or patch repair, which is the sentence the "concrete repair" searches match; nothing to rewrite there. Jobber shows completed 2026 work only in Columbia (six jobs) and New Franklin (one), so on 28 Dec the "we work here regularly" lines on the other pages were reworded to service-area statements and the New Franklin note now names the job (house and shed, hole filled, lot graded). Job notes and photos go on as real jobs finish. Next: pull three New Franklin photos from Drive onto the Boonville and Fayette pages. Town posts this quarter: Jefferson City (11 Jan), Moberly (11 Feb), Fayette (8 Mar).
 
 **New clusters seen, noted, not chased**
 - St. Joseph demolition (712 impressions at 50+). Three hours away. Ignore. If it grows, check /demolition/ for wording that reads as statewide.
@@ -144,16 +172,18 @@ GA4 now reports an "AI Assistant" channel: 13 sessions from 10 people this quart
 
 1. Keep the structured facts current: Business, FAQ and Service schema, `llms.txt`, price ranges on the pages.
 2. Add the three new service pages from Q4 (commercial, asbestos, estimate) to `llms.txt` if they are missing.
-3. Monthly hand check with Chris: ask ChatGPT, Perplexity and Gemini the three head queries and "how much to remove a mobile home in Missouri." Record whether ATLAS is named and which page is cited. This did not happen in Q4; the first one is the Q1 baseline.
+3. Monthly hand check: ask ChatGPT, Perplexity and Gemini the three head queries and "how much to remove a mobile home in Missouri." Record whether ATLAS is named and which page is cited. Baseline taken 28 Dec: 8 of 8 on ChatGPT and Gemini (section 1). Perplexity needs a signed-in check.
 4. Citations (Lane D) are the AI lever. Engines cannot confirm a business that only exists on its own site and Facebook.
 
 ### Lane D — Citations and links
 
-The 23 Nov check found no third-party listings beyond Facebook and no backlinks. None of the October citation work happened. This is the widest gap in the plan and all of it sits in section 9.
+The 23 Nov check found no third-party listings beyond Facebook and no backlinks. The 28 Dec check found one: a claimed, verified Rooted CoMo listing (rootedcomo.com/listing/atlas-demolition-site-work/) with the right name, phone and a followed link to the site. It only lacks business hours. The rest of the October citation work has not happened and sits in section 9.
+
+- Instagram still shows the name "ATLAS Demo & Site." Both Instagram and Facebook link to `http://www.deployatlas.com`, which redirects twice. Facebook's About line still says "demolition and land clearing." All three need an edit from someone signed in.
 
 - January: Bing Places, Apple Business Connect, Yelp. All free, two import from the Google profile.
 - February: BBB profile check, Nextdoor, LinkedIn, Angi free listing, Yellow Pages.
-- March: Columbia Chamber membership (first real backlink), one supplier or sub link to the parking lot page.
+- March: Columbia Chamber membership, Venture tier at $500 a year (one directory category and a listing with a website link). One supplier or sub link to the parking lot page.
 - The brand query "atlas demolition" sits at 9.0 because Google mixes in other Atlas Demolition companies. Listings that tie the name to Columbia and (573) 234-6641 settle that.
 
 ---
@@ -221,7 +251,8 @@ demolition contractor Columbia MO · house demolition Columbia MO · mobile home
 - **Leads:** form submissions go to the ATLAS Leads app with first-touch ad tracking (10 Nov). Consent required for calls and texts. Sticky call, text and estimate bar on phones.
 - **Proof:** job notes from real Jobber jobs on the Columbia, Boonville and Fayette pages (23 Nov).
 - **Measured for the first time:** reviews (18), citations (none), backlinks (none), map pack (first), GA4 leads and phone clicks.
-- **Not done:** citation cleanup, backlinks, AI-search checks, PageSpeed, WebP pass, photos on money pages, job proof on four town pages.
+- **Not done:** citation cleanup, backlinks, WebP pass, photos on money pages, job proof on four town pages.
+- **28 Dec, after the audit:** home page images cut from 8.7 MB to about 2.5 MB (five files resized and recompressed, the About photo now lazy-loads). The seven "Learn More" links on the home page now name their service. /estimate/ gained a section on what the estimate covers. Town page wording brought in line with Jobber. Not changed: the render-blocking font and stylesheet requests, because both pages already score 97–100 on performance.
 
 ---
 
@@ -231,16 +262,17 @@ Work down the list as time allows. Nothing here has a deadline except the weekly
 
 **New this quarter**
 
-- [ ] Give Claude two numbers for the scorecard: today's Google review count and roughly how many photos went onto the profile since October.
-- [ ] Open pagespeed.web.dev on your phone, run the home page and /concrete/parking-lot-removal/, and send a screenshot of each. The automated check has been blocked three quarters running.
+- [ ] Give Claude one number for the scorecard: roughly how many photos went onto the Google profile since October. (Review count came in on 28 Dec: 19.)
+- [ ] Request indexing for /concrete/parking-lot-removal/ in Search Console (URL inspection, "Request indexing").
 - [ ] Decide the CTA wording for good: "Free estimate" (what the site says since 8 Dec) or "Free consultation" (what the routines and the Notion table still say). Tell Claude and he'll make them match.
 - [ ] Approve the blog task fix. It ran on time 8 of 25 times last quarter. The fix is a weekday schedule with catch-up, plus keeping the Mac awake at 1 PM.
-- [ ] Say what the New Franklin job was (house, building, slab) and drop the 2026 job photos onto the T9 drive. Asked in November and December.
+- [ ] Drop photos onto the T9 drive for the jobs missing from Drive: Columbia deck removal and bathroom gut (June), the Vandiver Place and Clark mobile homes (October), the two Columbia interior jobs (November), the Rocheport greenhouse, deck and fence removal (November), and anything shot after 27 Aug.
+- [ ] Say whether any finished work exists in Jefferson City, Fulton, Moberly, Fayette, Boonville or Ashland that is not in Jobber. Until then those pages make no job claims.
+- [ ] Approve the Instagram name, the two website links and the Facebook About line being changed (Instagram: "ATLAS Demolition & Site Work"; both links: https://deployatlas.com; Facebook About: drop land clearing, add concrete).
 
 **Quick checks**
 
 - [ ] Submit the estimate form once from your phone and confirm where the lead lands (Leads app, Jobber, email). Tell Claude the result.
-- [ ] Instagram bio says "ATLAS Demolition & Site Work" and links to https://deployatlas.com. (The Facebook page name was confirmed on 23 Nov.)
 
 **Photos and proof (unblocks the money pages and location pages)**
 
@@ -299,4 +331,6 @@ Work down the list as time allows. Nothing here has a deadline except the weekly
 
 **Blog schedule for this quarter:** 24 rows in Notion, 4 Jan → 25 Mar, plus two carried December rows (Fulton commercial concrete, asbestos abatement cost) at the top of the table for this week's runs.
 
-**Known gaps in the routines.** The blog task misses about half its runs. The 1 Nov monthly review left no update. This quarterly run fired six days late. PageSpeed has never returned a number. The routine prompts still say "free consultation" and name /consultation/, which the site retired on 8 Dec.
+**Outside this repo.** Two routines run elsewhere as of 28 Dec: a Monday 8 AM social and GBP draft routine, and a first-Monday local and AI search check that repeats the 28 Dec hand checks. Their results should be copied into the monthly update here.
+
+**Known gaps in the routines.** The blog task misses about half its runs. The 1 Nov monthly review left no update. This quarterly run fired six days late. The PageSpeed API has never returned a number (the 28 Dec figures were taken by hand). The routine prompts still say "free consultation" and name /consultation/, which the site retired on 8 Dec.
