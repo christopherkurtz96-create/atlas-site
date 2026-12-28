@@ -5,7 +5,7 @@ description: ATLAS Demolition & Site Work SEO skill. Local + organic + AI search
 
 # ATLAS Demolition & Site Work SEO Skill
 
-Rewritten 24 Sep 2026 for the demolition-plus-concrete repositioning. The quarter plan lives at `docs/seo/2026-q4-seo-plan.md`; the audit at `docs/audit/2026-09-repositioning-audit.md`. This file is the standing strategy.
+Rewritten 24 Sep 2026 for the demolition-plus-concrete repositioning. Current plan: `docs/seo/2027-q1-seo-plan.md` (Q1 2027; the prior quarter is `docs/seo/2026-q4-seo-plan.md`); the audit at `docs/audit/2026-09-repositioning-audit.md`. This file is the standing strategy.
 
 ## Business context
 
