@@ -335,3 +335,109 @@ Work down the list as time allows. Nothing here has a deadline except the weekly
 **Outside this repo.** Two routines run elsewhere as of 28 Dec: a Monday 8 AM social and GBP draft routine, and a first-Monday local and AI search check that repeats the 28 Dec hand checks. Their results should be copied into the monthly update here.
 
 **Known gaps in the routines.** The blog task misses about half its runs. The 1 Nov monthly review left no update. This quarterly run fired six days late. The PageSpeed API has never returned a number (the 28 Dec figures were taken by hand). The routine prompts were switched to "Free estimate" and /estimate/ on 28 Dec.
+
+---
+
+## Monthly update — 2027-01-01
+
+### Numbers (28 days vs prior 28)
+
+Windows: 2 Dec – 29 Dec 2026 against 4 Nov – 1 Dec 2026.
+
+| Metric | This 28 days | Prior 28 | Change |
+|---|---|---|---|
+| Clicks | 27 | 31 | −13% |
+| Impressions | 3,574 | 2,201 | +62% |
+| Average position | 22.1 | 14.2 | 7.9 worse |
+| Non-brand impressions (reported queries) | 1,613 | 649 | +149% |
+| St. Joseph queries (noise) | 679 at 51.7 | 115 at 55.2 | +490% |
+
+Read the position line with the St. Joseph line. Twelve St. Joseph queries put 679 impressions on the home page and /demolition/ at position 50+. That is most of the impression gain and all of the position loss. Take them out and impressions are up roughly 39% (about 2,900 against 2,090).
+
+No reported query earned a click this window. The 27 clicks came from the home page (6), the Google profile link (5), the asbestos inspection post (3), the permit post (3), the mobile home cost post (2) and the hub (2). The mobile home post is where the clicks went: 8 down to 2 at the same position, in the last four weeks of the year.
+
+**Tracked queries**
+
+| Query | Position | Impressions | Prior position | Change |
+|---|---|---|---|---|
+| demolition contractor Columbia MO | not seen | — | not seen | — |
+| house demolition Columbia MO | not seen | — | not seen | — |
+| mobile home removal cost | 8.6 | 7 | 21.0 | up 12.4 |
+| mobile home demolition cost | 11.9 | 46 | 13.0 | up 1.1 |
+| concrete removal Columbia MO | not seen | — | not seen | — |
+| concrete removal cost per square foot | 22.8 | 8 | 37.8 | up 15.0 |
+| concrete removal cost | 43.0 | 22 | 32.3 | down 10.7 |
+| parking lot removal Columbia MO | not seen | — | not seen | — |
+| driveway replacement | 6.3 | 49 | 12.0 | up 5.7 |
+| concrete driveway replacement Columbia MO | not seen | — | not seen | — |
+| demolition Jefferson City MO | not seen | — | not seen | — |
+| asbestos removal Columbia MO | 11.4 | 9 | 11.4 | flat |
+
+**Top 15 non-brand queries by impressions**
+
+| Query | Impressions | Position | Prior |
+|---|---|---|---|
+| demolition estimate near me | 104 | 52.1 | 37 at 79.2 |
+| demolition company st joseph mo | 82 | 53.6 | 39 at 55.4 |
+| house demolition st joseph mo | 81 | 51.0 | 25 at 56.3 |
+| structure demolition st joseph mo | 79 | 55.5 | 3 at 60.0 |
+| commercial demolition st joseph mo | 69 | 44.9 | 2 at 45.5 |
+| residential demolition st joseph mo | 67 | 53.2 | 30 at 54.1 |
+| building demolition st joseph mo | 64 | 48.8 | new |
+| demolition services st joseph mo | 53 | 51.3 | 12 at 54.7 |
+| selective demolition st joseph mo | 53 | 51.3 | 2 at 62.0 |
+| driveway replacement | 49 | 6.3 | 14 at 12.0 |
+| demolition contractor st joseph mo | 46 | 54.6 | new |
+| mobile home demolition cost | 46 | 11.9 | 25 at 13.0 |
+| industrial dismantling contractor | 45 | 41.3 | new |
+| demolition for site preparation branson, mo | 43 | 39.2 | new |
+| specialist demolition contractors | 42 | 58.5 | 20 at 64.2 |
+
+**Top 10 pages by impressions**
+
+| Page | Impressions | Clicks | Position | Prior |
+|---|---|---|---|---|
+| / | 737 | 6 | 46.1 | 276 at 30.1 |
+| /blog/mobile-home-removal-cost-mid-missouri | 657 | 2 | 7.7 | 499 at 7.5 |
+| /demolition/ | 580 | 2 | 42.2 | 123 at 36.0 |
+| /blog/asbestos-inspection-before-demolition-missouri | 332 | 3 | 9.6 | 341 at 8.3 |
+| /blog/concrete-removal-cost-columbia-mo | 224 | 0 | 15.8 | 166 at 18.1 |
+| / (Google profile link) | 156 | 5 | 5.6 | 251 at 6.7 |
+| /blog/house-demolition-cost-columbia-mo | 146 | 0 | 9.3 | 108 at 5.5 |
+| /locations/fayette-mo | 140 | 0 | 42.9 | 42 at 16.2 |
+| /blog/demolition-permit-columbia-mo | 131 | 3 | 7.8 | 112 at 8.3 |
+| /locations/fulton-mo | 115 | 1 | 24.3 | 69 at 14.6 |
+
+**Clusters that moved more than 30%**
+
+- St. Joseph demolition: 115 → 679 impressions. Noise, three hours away. Lands on the home page (497), /demolition/ (270) and the Fayette page (65).
+- Industrial and plant demolition: 31 → 186 at 50.8. National intent, lands on /demolition/.
+- Driveway: 22 → 79 impressions, position 15.9 → 13.7. The head term is at 6.3. Best real gain of the month.
+- Demolition estimate and "near me": 63 → 141, position 49.2 → 41.9. The 28 Dec copy on /estimate/ had one day in this window, so this is not that yet.
+- Concrete, all queries: 109 → 183 at 25.3. The "concrete repair <town>" searches (69 impressions at 12–16) land on the Fayette, Moberly and Ashland pages.
+- Asbestos: 69 → 44, position 12.9 → 14.7. Down 36%.
+- Permit queries: 11 → 3. Small numbers, but the permit post itself held at 7.8 with 3 clicks.
+- Parking lot: 1 impression. The page is still not being crawled.
+- The Fayette, Fulton, Ashland and Boonville pages show positions 10–27 worse. That is St. Joseph and industrial impressions landing on them, not lost ground on local terms.
+
+### Site check
+
+72 pages, average 275 ms, 0 issues. All seven host, redirect and error checks pass. No fixes needed.
+
+### Blog
+
+Shipped 6 in December (7, 10, two on 17, two on 28 Dec; counted from git, since the Notion table was replaced on 28 Dec and only shows the two carried rows as DONE). Missed 0 open. Queue depth 24 (4 Jan → 25 Mar). Rows added 0.
+
+### Suggestions (ranked by expected impact)
+
+1. Rewrite the title and meta description on the mobile home cost post to lead with the price range, and put the single-wide and double-wide table on /demolition/mobile-home-removal/. It is the largest page on the site by real impressions (657 at 7.7) and it got 2 clicks; the listing is being seen and passed over.
+2. Put "driveway replacement" in the H1 or first sentence of /concrete/driveway-replacement/ before the 7 Jan post links to it. The term moved from 12.0 to 6.3 on 49 impressions and is the closest concrete query to the top 5.
+3. Pull the house demolition cost refresh forward from February to the week of 4 Jan. The post fell from 5.5 to 9.3 on 146 impressions, and Monday's house demolition post will link straight to it.
+4. Link /demolition/ to /estimate/ with the words "demolition estimate" in the link. "Demolition estimate near me" is the top non-brand query (104 impressions, 79 → 52) and Google shows the hub for it twice as often as the estimate page.
+5. Do the statewide-wording check on the home page and /demolition/ that section 3 called for if St. Joseph grew. It grew six times over. It costs no clicks, but it buries the average position figure, so future updates should report impressions and position with St. Joseph removed.
+
+### For Chris this month
+
+- Request indexing for /concrete/parking-lot-removal/ in Search Console (URL inspection, "Request indexing"). Two minutes. One impression in 28 days.
+- Create the Bing Places listing at bingplaces.com by importing the Google profile. Ten minutes. Still zero citations beyond Rooted CoMo and Facebook.
+- Text the review link to the last three finished jobs and ask them to name the work and the town. 19 reviews against a target of 25.
